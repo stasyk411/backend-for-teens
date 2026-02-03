@@ -39,6 +39,6 @@
 ### 2. Клонируйте ваш форк
 
 ```bash
-git clone https://github.com/ВАШ_ЛОГИН/backend-for-teens.git
+git clone https://github.com/stasyk411/backend-for-teens.git
 cd backend-for-teens
 ```
